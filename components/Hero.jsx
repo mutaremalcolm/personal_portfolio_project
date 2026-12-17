@@ -30,7 +30,10 @@ const Hero = ({theme}) => {
                     <h1 className="h1 mb-4">Hi my name is Malcolm Mutare</h1>
                     <p className="subtitle max-w-[490px] mx-auto xl:mx-0"> 
                     I am a Software Engineer (Front End) based in Pretoria, South Africa.
-                    I work with Typescript, React, Vite, NextJS, Jest for TDD, Tanstack/React Query, Storybook & Tailwind. I love Linux and also enjoy working with Redux & Zustand.
+                    I build scalable, user-focused solutions with TypeScript, React, Next.js, Vite, TanStack Query, Storybook, 
+                    Tailwind, and Jest for TDD, and I ❤️ working with Linux. Alongside my front-end expertise, 
+                    I am expanding into back-end and cloud systems with Go, PostgreSQL, REST APIs, Docker, and AWS while 
+                    embracing AI to enhance my engineering workflows.
                     </p>
                     {/*buttons*/}
                     <div className="flex flex-col gap-y-3 md:flex-row gap-x-3 mx-auto xl:mx-0 mb-6">   
