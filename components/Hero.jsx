@@ -27,13 +27,14 @@ const Hero = ({theme}) => {
                     <div className="text-sm uppercase font-semibold mb-4 text-primary
                      tracking-[4px]">Front End Developer {`</>`}
                      </div> 
-                    <h1 className="h1 mb-4">Hi my name is Malcolm Mutare</h1>
-                    <p className="subtitle max-w-[490px] mx-auto xl:mx-0"> 
-                    I am a Software Engineer (Front End) based in Pretoria, South Africa.
-                    I build scalable, user-focused solutions with TypeScript, React, Next.js, Vite, TanStack Query, Storybook, 
-                    Tailwind, and Jest for TDD, and I ❤️ working with Linux. Alongside my front-end expertise, 
-                    I am expanding into back-end and cloud systems with Go, PostgreSQL, REST APIs, Docker, and AWS while 
-                    embracing AI to enhance my engineering workflows.
+                    <h1 className="h1 mb-4">Hi, I'm Malcolm Mutare</h1>
+                        <p className="subtitle max-w-[490px] mx-auto xl:mx-0">
+                         I'm a Front End Software Engineer based in Pretoria, South Africa,
+                         building payments and property-management features with TypeScript and React.
+                         My toolkit includes Next.js, Vite, TanStack Query, Storybook, Tailwind,
+                         Vitest and Jest, and I ❤️ working with Linux. I'm an AWS Certified Cloud
+                         Practitioner, growing my back-end skills with Go, PostgreSQL, REST APIs
+                         and Docker, and using AI to sharpen my engineering workflow.
                     </p>
                     {/*buttons*/}
                     <div className="flex flex-col gap-y-3 md:flex-row gap-x-3 mx-auto xl:mx-0 mb-6">   
